@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.velmanie2211_byte.twa",
+      "sha256_cert_fingerprints": [
+        "C7:A8:42:D6:6D:F4:58:92:6A:6B:FA:78:12:CC:E3:A7:DC:67:FC:6A:0C:04:02:D2:7F:45:B0:A3:30:AE:98:64"
+      ]
+    }
+  }
+]
+
